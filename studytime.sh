@@ -11,5 +11,14 @@ do
 
     read -p "Enter your choice: " choice
 
-    # Add a case statement here
+    case "$choice" in
+        1)
+            read -p "Enter class name: " class
+            read -p "Enter study time in minutes: " minutes
+            echo "$class: $minutes minutes"
+            ;;
+        5)
+            break
+            ;;
+    esac
 done
