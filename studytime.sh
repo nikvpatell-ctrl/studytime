@@ -18,8 +18,13 @@ do
             echo "$class,$minutes" >> studydata.csv
             echo "Class saved successfully!"
             ;;
+        2)
+            echo "===== Study Schedule ====="
+            awk -F, '{print $1 ": " $2 " minutes"}' studydata.csv
+            ;;
         5)
             break
             ;;
     esac
 done
+
