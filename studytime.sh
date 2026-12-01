@@ -22,9 +22,11 @@ do
             echo "===== Study Schedule ====="
             awk -F, '{print $1 ": " $2 " minutes"}' studydata.csv
             ;;
+        3)
+            awk -F, '{total += $2} END {print "Total study time:", total+0, "minutes"}' studydata.csv
+            ;;
         5)
             break
             ;;
     esac
 done
-
