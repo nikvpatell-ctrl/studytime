@@ -25,6 +25,15 @@ do
         3)
             awk -F, '{total += $2} END {print "Total study time:", total+0, "minutes"}' studydata.csv
             ;;
+        4)
+            read -p "Enter class name: " class
+            read -p "Enter new study time: " minutes
+
+            awk -F, -v OFS=, -v name="$class" -v time="$minutes" '$1 == name {$2 = time} {print}' studydata.csv > temp.csv
+
+            mv temp.csv studydata.csv
+            echo "Study time updated!"
+            ;;
         5)
             break
             ;;
