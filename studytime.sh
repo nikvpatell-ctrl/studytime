@@ -15,7 +15,8 @@ do
         1)
             read -p "Enter class name: " class
             read -p "Enter study time in minutes: " minutes
-            echo "$class: $minutes minutes"
+            echo "$class,$minutes" >> studydata.csv
+            echo "Class saved successfully!"
             ;;
         5)
             break
