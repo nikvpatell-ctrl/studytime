@@ -1,9 +1,56 @@
-StudyTime is a Bash program that helps students manage their study time across different classes. It allows users to create their own study schedules based on how much time they want to spend on each subject.
+# StudyTime
 
-Project Goal: The goal of StudyTime is to help students better organize their studying. Since some classes require more time than others, the program gives users a way to plan their study time and make adjustments whenever their priorities change.
+## Project Description
 
-MVP Features: The program will allow users to add classes, set how much time they want to study for each one, and view their schedule along with the total study time. Users will also be able to change their study times and save their schedules so they can access them again later.
-Tech Stack: StudyTime will be written in Bash and developed using Ubuntu Linux. It will use commands such as read, echo, printf, awk, and sort. Study schedules will be stored in a CSV file, and Git and GitHub will be used for version control.
+StudyTime is a Bash program that helps students manage their study time across different classes. Users can create their own study schedules and make changes based on their priorities.
 
+## Project Goal
 
-Future:Once the main features are working, I plan to add a timer that users can follow during their study sessions. I also want to add a way to mark sessions as completed, view weekly study summaries, and receive reminders to take breaks.
+As a student, I sometimes have trouble managing how much time I spend studying for each class. The goal of StudyTime is to make it easier to organize study time and adjust schedules when needed.
+
+## MVP Features
+
+- Add classes and study times.
+- Save schedules in a CSV file.
+- View saved study schedules.
+- Calculate total study time.
+- Change study times for existing classes.
+- Prevent duplicate classes and invalid inputs.
+- Access saved schedules after closing the program.
+
+## Tech Stack
+
+- Bash
+- Ubuntu Linux
+- CSV file storage
+- awk
+- Git and GitHub
+
+## How to Run
+
+Clone the repository:
+
+```bash
+git clone https://github.com/nikvpatell-ctrl/studytime.git
+cd studytime
+```
+
+Run the program:
+
+```bash
+chmod +x studytime.sh
+./studytime.sh
+```
+
+Select an option from the menu to manage your study schedule.
+
+## Data Storage
+
+StudyTime stores class names and study times in studydata.csv. Study times are stored in minutes to make calculations easier. The program uses awk to read, calculate, and update the stored data.
+
+## Future Plans
+
+- Add a study session timer.
+- Allow users to mark study sessions as completed.
+- Display weekly study summaries.
+- Add reminders to take breaks.
